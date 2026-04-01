@@ -12,7 +12,7 @@ app.use(express.json());
 app.use(
   cors({
     credentials: true,
-    origin: process.env.FRONTEND_URL,
+    origin: "http://localhost:5173",
   }),
 );
 
@@ -31,7 +31,7 @@ app.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "build", "index.html"));
 });
 
-const PORT = process.env.PORT;
+const PORT = 8000;
 app.listen(PORT, () => console.log(`Backend is running on PORT ${PORT}`));
 
 module.exports = app;

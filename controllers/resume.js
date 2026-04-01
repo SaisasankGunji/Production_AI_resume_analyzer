@@ -7,7 +7,7 @@ const fs = require("fs");
 require("dotenv").config();
 
 const cohere = new CohereClient({
-  token: process.env.COHERE_API_KEY,
+  token: KHduhX4Uz9osAIp7v2ORZpgjtoVMoyRkPlf2WF4p,
 });
 
 exports.addResume = async (req, res) => {
